@@ -1,3 +1,5 @@
+<img src="logo.png" alt="" width="96">
+
 # Street Poker
 
 Texas Hold'em entre amis dans le navigateur (téléphone ou PC). **Jetons fictifs uniquement, aucun argent réel.**
